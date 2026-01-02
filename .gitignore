@@ -1,7 +1,11 @@
 clase_3/jupyter_notebooks/neural_networks/.ipynb_checkpoints/
 clase_3/wandb
+CLASE 3/data/MNIST
+CLASE 4/Notebooks/data/FashionMNIST
 clase_4/ejercicios/wandb
 clase_4/ejercicios/best_model.pth
+clase_5/Notebooks/data/MNIST
+clase_5/Notebooks/wandb
 clase_5/jupyter_notebooks/wandb
 clase_5/data
 clase_6/jupyter_notebooks/wandb
@@ -9,5 +13,13 @@ clase_7/jupyter_notebooks/local
 clase_7/jupyter_notebooks/data
 clase_7/jupyter_notebooks/wandb
 .venv
-*.py
+#*.py
 **/online/
+
+__pycache__/
+
+**/MNIST
+**/FashionMNIST
+**/wandb
+**/hymenoptera_data
+**/samples
