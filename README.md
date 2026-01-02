@@ -54,3 +54,8 @@ Este repositorio contiene el material de clases (presentaciones, ejercicios y no
 ### [Clase 8](clase_8/README.md)
 * Transfer Learning
 * Generative Adversarial Networks
+
+---
+### Repositorio del Curso
+
+https://github.com/FIUBA-Posgrado-Inteligencia-Artificial/aprendizaje_profundo/tree/ap_2026
